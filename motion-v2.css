@@ -1,0 +1,12 @@
+/* Overfill each clipped frame just enough for the increased scroll travel. */
+@media (prefers-reduced-motion: no-preference) {
+  .motion-frame img {
+    transform: translate3d(0,var(--parallax-y,0px),0) scale(1.37);
+  }
+  .hero-art .hero-window img { object-position: 51% 51%; }
+}
+@media (max-width:620px) and (prefers-reduced-motion: no-preference) {
+  .motion-frame img {
+    transform: translate3d(0,var(--parallax-y,0px),0) scale(1.30);
+  }
+}
