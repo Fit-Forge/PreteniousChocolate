@@ -1,0 +1,86 @@
+/* The Atelier: an editorial portrait, not a catalogue entry. */
+.atelier.atelier-editorial {
+  position:relative; isolation:isolate; overflow:hidden;
+  grid-template-columns:minmax(0,.92fr) minmax(0,1fr);
+  align-items:center; gap:clamp(2.4rem,6.5vw,8rem);
+  padding:clamp(4.5rem,8vw,9rem) 9vw;
+  background:radial-gradient(ellipse at 18% 20%,#30161c 0,#100a0d 45%,#080608 80%);
+  border-block:1px solid #a581524d;
+}
+.atelier-editorial::after {
+  content:""; position:absolute; inset:2.8rem 4.5vw;
+  pointer-events:none; border:1px solid #a5815230; z-index:-1;
+}
+.atelier-editorial > .atelier-portrait {
+  height:auto; min-height:0; max-height:none; width:100%;
+  position:relative; overflow:visible; border:none;
+  padding:10px 10px 0;
+  outline:1px solid #b18c545c;
+  background:#0b080a;
+  box-shadow:0 18px 55px #0008;
+}
+.atelier-editorial > .atelier-portrait::after {
+  inset:10px 10px auto; aspect-ratio:1146 / 1536;
+  box-shadow:inset 0 0 65px #07040530;
+  background:linear-gradient(145deg,transparent 59%,#08040826);
+}
+.atelier-editorial .atelier-portrait img {
+  position:static; display:block; width:100%; height:auto;
+  aspect-ratio:1146 / 1536; object-fit:contain; object-position:center;
+  filter:saturate(.84) contrast(1.06) brightness(.96);
+}
+.atelier-portrait figcaption {
+  display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap;
+  padding:1rem .2rem; gap:.5rem; color:#d9ba87;
+  font:italic clamp(.9rem,1.35vw,1.2rem)/1.2 'Black Label Bodoni',var(--serif);
+}
+.atelier-portrait figcaption span {
+  color:#bba58c; font:400 .62rem/1.4 var(--sans);
+  text-transform:uppercase; letter-spacing:.16em;
+}
+.atelier-editorial-copy {min-width:0;}
+.atelier-editorial-copy .eyebrow {letter-spacing:.2em;}
+.atelier-editorial-copy .eyebrow::after {
+  content:"";display:block;width:3.8rem;height:1px;background:#cfa36b;margin:1.45rem 0 1.75rem;
+}
+.atelier-editorial h2 {
+  color:#f5e7d6;font-size:clamp(2.7rem,4.45vw,5.4rem);
+  line-height:1.01;letter-spacing:-.045em;text-wrap:balance;
+  margin:0 0 2rem;
+}
+.atelier-editorial h2 em {
+  display:block;font:italic 400 1em/1.05 'Black Label Bodoni',var(--serif);
+  color:#f2ddbd;letter-spacing:-.05em;
+}
+.atelier-editorial .atelier-story {max-width:47ch;}
+.atelier-editorial .atelier-story p {
+  font:400 clamp(1rem,1.19vw,1.14rem)/1.7 var(--sans);
+  color:#d9c9ba;margin-bottom:1rem;
+}
+.atelier-editorial .atelier-story .atelier-quote {
+  border-left:1px solid #b18c54;padding-left:1.2rem;margin:1.55rem 0 0;
+  font:italic 400 clamp(1.35rem,2vw,2rem)/1.35 'Black Label Bodoni',var(--serif);
+  color:#f2d6ad;
+}
+.atelier-editorial .signature {
+  font:italic 400 clamp(2rem,3.1vw,3.2rem)/1.12 'Black Label Bodoni',var(--serif)!important;
+  color:#d9b477!important;margin-top:1.85rem;
+}
+.atelier-editorial .signature span {
+  display:block;color:#bba58c;font:400 .67rem/1.5 var(--sans);
+  text-transform:uppercase; letter-spacing:.25em;margin-top:.5rem;
+}
+@media(max-width:780px) {
+  .atelier.atelier-editorial {grid-template-columns:minmax(0,1fr);gap:2.75rem;padding:4rem 8vw;}
+  .atelier-editorial::after {inset:1.25rem 4vw;}
+  .atelier-editorial > .atelier-portrait {max-width:460px; margin-inline:auto;}
+  .atelier-editorial h2 {font-size:clamp(2.4rem,8.5vw,4.2rem);margin-bottom:1.5rem;}
+  .atelier-editorial-copy .eyebrow {font-size:.68rem;letter-spacing:.17em;}
+  .atelier-editorial-copy .eyebrow::after {margin:.95rem 0 1.2rem;}
+  .atelier-editorial .atelier-story {max-width:60ch;}
+}
+@media(max-width:360px){
+  .atelier-editorial h2 {font-size:2.15rem;}
+  .atelier-editorial .atelier-portrait {padding:6px 6px 0;}
+  .atelier-editorial > .atelier-portrait::after {inset:6px 6px auto;}
+}
