@@ -62,3 +62,12 @@
   .valentine h2 {font-size:2.25rem;}
   .mast nav a {font-size:.59rem;}
 }
+
+/* A fifth navigation destination: let the masthead breathe on tablets. */
+@media(min-width:781px) and (max-width:1050px) {
+  .mast {flex-wrap:wrap; gap:1rem}
+  .mast nav {order:3; width:100%;justify-content:space-between;gap:1rem}
+}
+@media(max-width:440px) {
+  .mast nav {justify-content:center;gap:.6rem 1rem;}
+}
