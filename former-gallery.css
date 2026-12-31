@@ -1,0 +1,46 @@
+/* The photographic archive: editorial plates, not a current menu. */
+#past-batches{padding:clamp(4rem,8vw,8rem) clamp(1rem,6vw,6rem);background:radial-gradient(ellipse at 15% 0%,#39131f 0%,#160d12 44%,#0e0a0c 95%);border-block:1px solid #c5a16f38;isolation:isolate}
+#past-batches .archive-heading{display:grid;grid-template-columns:minmax(0,1.28fr) minmax(0,.72fr);align-items:end;gap:clamp(2rem,5vw,5rem);max-width:1320px;margin:0 auto clamp(2rem,5vw,4.5rem)}
+.archive-heading h2{font-family:var(--serif);font-size:clamp(3.2rem,7.6vw,8.2rem);line-height:.87;letter-spacing:-.063em;margin-top:1rem}
+.archive-heading h2 em{color:var(--gold);font-weight:400}
+.archive-heading .archive-intro{max-width:37ch;color:#e1ccbd;font-size:clamp(1rem,1.36vw,1.18rem)}
+.archive-heading .door{margin-top:1.25rem;letter-spacing:.13em}
+.archive-plate-grid{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.9rem,2vw,1.75rem)}
+.archive-plate{min-width:0}
+.archive-plate.featured{grid-column:span 2}
+.archive-plate>a{position:relative;display:block;overflow:hidden;isolation:isolate;border:1px solid #c9a06b5c;background:#110b10;aspect-ratio:1.15;cursor:zoom-in;text-decoration:none}
+.archive-plate.featured>a{aspect-ratio:2.38}
+.archive-plate img{width:100%;height:100%;object-fit:cover;object-position:50% 52%;transition:transform .65s cubic-bezier(.2,.72,.24,1)}
+.archive-plate>a::after{content:"";pointer-events:none;position:absolute;inset:0;box-shadow:inset 0 0 50px #12070b32;transition:box-shadow .4s}
+.archive-plate>a:focus-visible::after,.archive-plate>a:hover::after{box-shadow:inset 0 0 80px #12070b44}
+.archive-plate>a:hover img{transform:scale(1.045)}
+.archive-plate-caption{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.75rem;align-items:center;padding:.85rem 0 .55rem;border-bottom:1px solid #c9a06b34;color:#e3c9a6}
+.plate-no{font: .64rem var(--sans);letter-spacing:.16em;color:#c49c68}
+.plate-name{font:italic clamp(1.12rem,1.9vw,1.65rem)/1.12 var(--serif)}
+.plate-open{font:1rem var(--sans);color:#d4b78d}
+.archive-disclaimer{max-width:1320px;margin:2rem auto 0;font-size:.73rem;letter-spacing:.11em;text-transform:uppercase;color:#c7a98a;text-align:right}
+.archive-lightbox{width:min(96vw,1050px);max-height:96vh;max-height:96svh;overflow:auto;border:1px solid #ba945d95;background:#0c080b;color:var(--paper);padding:clamp(.8rem,2vw,1.6rem);margin:auto}
+.archive-lightbox::backdrop{background:#090609eb}
+.archive-lightbox .gallery-bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1rem}
+.archive-lightbox .gallery-bar p{font-size:.67rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.archive-lightbox button{min-height:44px;min-width:44px;border:1px solid #a6814a80;color:#f1d5aa;background:#1a1016;cursor:pointer;font-size:.85rem;padding:.6rem .9rem}
+.archive-lightbox button:hover{background:#472030}
+.archive-lightbox figure{background:#100b0f;display:grid;justify-items:center}
+.archive-lightbox figure img{width:100%;height:min(70vh,70svh);object-fit:contain}
+.archive-lightbox figcaption{padding:.9rem 0;font:italic 1.4rem var(--serif);color:var(--gold);text-align:center}
+.archive-lightbox .gallery-controls{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:.65rem}
+.archive-lightbox .gallery-controls>*:last-child{justify-self:end}
+.archive-lightbox .gallery-count{color:#d4b88c;font-size:.76rem;letter-spacing:.14em}
+@media(max-width:780px){
+ #past-batches .archive-heading{grid-template-columns:1fr;gap:1.4rem}
+ .archive-heading h2{font-size:clamp(3.25rem,12vw,5.6rem)}
+ .archive-heading .archive-intro{max-width:48ch}
+ .archive-plate-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem .75rem}
+ .archive-plate.featured,.archive-plate:last-child{grid-column:span 2}
+ .archive-plate.featured>a,.archive-plate:last-child>a{aspect-ratio:1.9}
+ .archive-plate-caption{gap:.36rem;padding:.65rem 0}
+ .plate-name{font-size:clamp(1rem,4.3vw,1.35rem)}
+ .plate-no{font-size:.56rem}
+ .archive-disclaimer{text-align:left;font-size:.65rem}
+}
+@media(prefers-reduced-motion:reduce){.archive-plate img,.archive-plate>a::after{transition:none}.archive-plate>a:hover img{transform:none}}
