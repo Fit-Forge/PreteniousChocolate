@@ -71,3 +71,5 @@
 @media(max-width:440px) {
   .mast nav {justify-content:center;gap:.6rem 1rem;}
 }
+
+.valentine-entry{display:inline-block;margin-top:1.25rem;padding:.65rem .85rem;border:1px solid #d5ae68;color:#f5d6aa;background:#190b11bb;text-decoration:none;text-transform:uppercase;font:600 .68rem/1.5 Arial,sans-serif;letter-spacing:.12em}.valentine-entry:hover{background:#e4bc83;color:#150a0c}
